@@ -1,0 +1,7 @@
+# robots.txt per ami-aim.github.io
+# I motori di ricerca leggono robots.txt solo alla radice del dominio: qui
+# si dichiara la sitemap dell'Archivio del Maoismo Italiano.
+User-agent: *
+Allow: /
+
+Sitemap: https://ami-aim.github.io/archivio-maoismo-italiano/sitemap.xml
